@@ -1,0 +1,306 @@
+
+/* Assignments Page Styles */
+
+.filter-section {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.filter-select,
+.search-input {
+  padding: 12px 20px;
+  /* Using theme variables for border and background */
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  font-size: 0.95rem;
+  background-color: var(--card-bg);
+  transition: var(--transition);
+}
+
+.filter-select {
+  min-width: 200px;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 250px;
+}
+
+.filter-select:focus,
+.search-input:focus {
+  outline: none;
+  /* Using theme primary color for focus state */
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.assignments-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 24px;
+}
+
+.assignment-card {
+  /* Using theme variables for background, shadow, border, and transition */
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  border: 2px solid transparent;
+}
+
+.assignment-card:hover {
+  transform: translateY(-4px);
+  /* Using theme hover shadow */
+  box-shadow: var(--shadow-hover);
+}
+
+.assignment-header {
+  margin-bottom: 16px;
+}
+
+.assignment-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.subject-badge {
+  background: var(--primary-color);
+  color:var(--background-color);
+  padding: 6px 14px;
+  border-radius: var(--border-radius);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: var(--border-radius);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Updated status badge colors to use theme variables */
+.status-pending {
+  background-color: rgba(251, 191, 36, 0.15);
+  color: var(--text-color);
+}
+
+.status-submitted {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: var(--accent-color);
+}
+
+.status-graded {
+  background-color: rgba(34, 197, 94, 0.15);
+  color: var(--success-color);
+}
+
+.status-overdue {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: var(--error-color);
+}
+
+.submission-stats {
+  /* Using theme secondary color for background */
+  background-color: var(--secondary-color);
+  padding: 6px 12px;
+  border-radius: var(--border-radius);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.assignment-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  /* Using theme text color */
+  color: var(--text-color);
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.assignment-subject {
+  /* Using theme text-light variable */
+  color: var(--text-light);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.assignment-description {
+  /* Using theme text-light variable */
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 16px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.assignment-footer {
+  margin-top: 20px;
+  padding-top: 20px;
+  /* Using theme secondary color for border */
+  border-top: 1px solid var(--secondary-color);
+}
+
+.assignment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  /* Using theme text-light variable */
+  color: var(--text-light);
+}
+
+.info-icon {
+  font-size: 1.1rem;
+}
+
+.grade-display {
+  font-weight: 600;
+  /* Using theme success color */
+  color: var(--success-color);
+}
+
+.assignment-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.enrolled-badge {
+  /* Using theme success color */
+  background-color: rgba(34, 197, 94, 0.15);
+  color: var(--success-color);
+  padding: 8px 16px;
+  border-radius: var(--border-radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  flex: 1;
+  text-align: center;
+}
+
+/* Modal Styles */
+.modal-body .mb-3 label {
+  font-weight: 600;
+  /* Using theme text color */
+  color: var(--text-color);
+  margin-bottom: 8px;
+}
+
+.modal-body .form-control,
+.modal-body .form-select {
+  /* Using theme variables for border and radius */
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border-color);
+  padding: 10px 14px;
+}
+
+.modal-body .form-control:focus,
+.modal-body .form-select:focus {
+  /* Using theme primary color for focus state */
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.modal-body textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Empty State */
+#noResults {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .assignments-container {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-section {
+    flex-direction: column;
+  }
+
+  .filter-select,
+  .search-input {
+    width: 100%;
+  }
+
+  .assignment-actions {
+    flex-direction: column;
+  }
+
+  .assignment-actions .btn {
+    width: 100%;
+  }
+}
+
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    color: var(--text-color);
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--text-light);
+    transition: var(--transition);
+}
+
+.modal-close:hover {
+    color: var(--text-color);
+}
+
+.modal-body {
+    padding: 25px;
+}
+
+.page-header{
+  margin-bottom: 20px;
+}
